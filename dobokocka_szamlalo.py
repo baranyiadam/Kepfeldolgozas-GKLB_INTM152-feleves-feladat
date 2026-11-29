@@ -8,10 +8,8 @@ import cv2
 import numpy as np
 
 
-# -----------------------------------------------------------------------------
+
 # DOBÓKOCKA-FELISMERŐ ALGORITMUS
-# A felismerési algoritmus a korábbi változatból származik.
-# -----------------------------------------------------------------------------
 def find_dice_and_pips(image):
     gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
     blurred = cv2.GaussianBlur(gray, (5, 5), 0)
@@ -78,9 +76,8 @@ def find_dice_and_pips(image):
     return dice
 
 
-# -----------------------------------------------------------------------------
+
 # SEGÉDFÜGGVÉNYEK
-# -----------------------------------------------------------------------------
 def read_image(path):
     """Ékezetes Windows-útvonalat is kezelő képbeolvasás."""
     try:
@@ -182,10 +179,7 @@ def create_charts(rows, output_dir):
 
     return True
 
-
-# -----------------------------------------------------------------------------
 # KIS MÉRETŰ GRAFIKUS FELÜLET – MAPPAVÁLASZTÁS ÉS ÁLLAPOTJELZÉS
-# -----------------------------------------------------------------------------
 class DiceStatisticsApp:
     def __init__(self, root):
         self.root = root
