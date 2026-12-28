@@ -10,7 +10,6 @@ import numpy as np
 
 
 # DOBÓKOCKA-FELISMERŐ ALGORITMUS
-# --- Beállítások (a kísérletekkel a tesztképeken hangolva) ---
 WORK_SIDE = 1400        # a kép hosszabbik oldala feldolgozáskor (px)
 NORM = 160              # a kockák erre az oldalhosszra normálva kerülnek a pöttykeresésbe (px)
 BG_AB_DIFF = 15         # ekkora színeltérés (Lab a,b) a háttértől: színes kocka
